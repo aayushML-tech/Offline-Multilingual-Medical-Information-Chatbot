@@ -1,0 +1,8 @@
+sentence-transformers
+faiss-cpu
+scikit-learn
+deep-translator
+fuzzywuzzy
+python-levenshtein
+pandas
+numpy
